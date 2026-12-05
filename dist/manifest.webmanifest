@@ -1,0 +1,18 @@
+{
+  "name": "Suvaicious POS",
+  "short_name": "Suvaicious",
+  "description": "Indian Cloud Kitchen & Restaurant POS Billing System",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFAF0",
+  "theme_color": "#AD5F1A",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='44' fill='%2334200F'/%3E%3Cpath d='M124 58c-8-7-18-10-30-10-20 0-34 11-34 26 0 16 14 23 32 27 16 4 23 8 23 17 0 10-9 16-23 16-12 0-22-4-30-13l-11 13c10 10 24 16 40 16 23 0 40-12 40-31 0-18-13-25-33-30-14-3-22-7-22-15 0-8 7-12 18-12 9 0 16 3 22 8l8-15z' fill='%23D98A3D'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
