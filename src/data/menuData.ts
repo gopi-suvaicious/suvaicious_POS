@@ -1,4 +1,4 @@
-import { CategoryItem, MenuProduct, ProductAddOn, ProductVariant } from '../types/pos';
+﻿import { CategoryItem, MenuProduct, ProductAddOn, ProductVariant } from '../types/pos';
 import { createDishImage } from '../utils/foodImages';
 
 export const INITIAL_CATEGORIES: CategoryItem[] = [

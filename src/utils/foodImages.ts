@@ -1,4 +1,4 @@
-export type DishVisualKey =
+﻿export type DishVisualKey =
   | 'idli'
   | 'dosa'
   | 'pongal'

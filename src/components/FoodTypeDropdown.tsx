@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from 'react';
+﻿import React, { useEffect, useRef, useState } from 'react';
 import { Check, ChevronDown, Utensils } from 'lucide-react';
 import { FoodTypeFilter } from '../types/pos';
 import { FoodTypeMark } from './FoodTypeMark';

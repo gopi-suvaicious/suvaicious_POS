@@ -1,4 +1,4 @@
-const CACHE_NAME = 'suvaicious-pos-shell-v1';
+﻿const CACHE_NAME = 'suvaicious-pos-shell-v1';
 const SHELL_ASSETS = ['/', '/index.html', '/manifest.webmanifest'];
 
 self.addEventListener('install', (event) => {

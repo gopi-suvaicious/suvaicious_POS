@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { Pencil, Plus, Trash2 } from 'lucide-react';
 import { MenuProduct } from '../types/pos';
 

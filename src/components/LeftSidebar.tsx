@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { Moon, Receipt, Store, Sun } from 'lucide-react';
 import { NavSection, ThemeMode } from '../types/pos';
 import { SuvaiciousLogo } from './SuvaiciousLogo';

@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Vite
+.vite/
+dist/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Build files
+build/
+.next/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Logs
+*.log
+
+# TypeScript
+*.tsbuildinfo
+
+# OS files
+.DS_Store
+Thumbs.db

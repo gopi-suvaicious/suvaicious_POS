@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+﻿import { useCallback, useEffect, useState } from 'react';
 import { CheckCircle2, ShoppingBag } from 'lucide-react';
 import { INITIAL_CATEGORIES, INITIAL_PRODUCTS } from './data/menuData';
 import {

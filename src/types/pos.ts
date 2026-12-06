@@ -1,4 +1,4 @@
-export type FoodType = 'veg' | 'non-veg' | 'egg';
+﻿export type FoodType = 'veg' | 'non-veg' | 'egg';
 
 export type ThemeMode = 'light' | 'dark';
 
